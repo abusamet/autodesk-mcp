@@ -1,0 +1,14 @@
+[build-system]
+requires=["setuptools>=61"]
+build-backend="setuptools.build_meta"
+[project]
+name="autodesk-mcp"
+version="0.1.0"
+description="Autodesk-all-products MCP server: AutoCAD, Revit, Fusion, Civil 3D, Maya and more"
+authors=[{name="Abu Samet Ibna Haque"}]
+license={text="MIT"}
+requires-python=">=3.11"
+[project.scripts]
+autodesk-mcp="autodesk_mcp.cli:main"
+[tool.setuptools.packages.find]
+where=["src"]
